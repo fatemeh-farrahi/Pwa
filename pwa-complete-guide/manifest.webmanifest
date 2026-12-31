@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "آزمایشگاه کامل PWA",
+  "short_name": "PWA Lab",
+  "description": "آموزش عملی قابلیت‌های PWA با JavaScript خالص",
+  "lang": "fa",
+  "dir": "rtl",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f3f6fb",
+  "theme_color": "#182b55",
+  "icons": [
+    { "src": "./icons/icon.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any maskable" }
+  ]
+}
