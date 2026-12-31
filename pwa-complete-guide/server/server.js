@@ -11,7 +11,7 @@ app.use(cors())
 app.use(express.json())
 const here = dirname(fileURLToPath(import.meta.url))
 // سرویس فایل‌های فرانت‌اند و API از یک origin برای ساده‌شدن Push و Background Sync
-app.use(express.static(resolve(here, '..')))
+app.use(express.static(resolve(here, '../..')))
 
 const { VAPID_SUBJECT, VAPID_PUBLIC_KEY, VAPID_PRIVATE_KEY } = process.env
 if (!VAPID_PUBLIC_KEY || !VAPID_PRIVATE_KEY || VAPID_PUBLIC_KEY.includes('PASTE_')) {
@@ -36,7 +36,7 @@ app.post('/api/push', async (req, res) => {
   const payload = JSON.stringify({
     title: req.body.title || 'PWA Lab',
     body: req.body.body || 'پیام آزمایشی',
-    url: '/'
+    url: '/pwa-complete-guide/'
   })
   const entries = [...subscriptions.entries()]
   const results = await Promise.allSettled(entries.map(([, sub]) => webpush.sendNotification(sub, payload)))
