@@ -7,6 +7,7 @@
   <meta name="description" content="آزمایشگاه آموزشی قابلیت‌های Progressive Web App با JavaScript خالص">
   <link rel="manifest" href="./manifest.webmanifest">
   <link rel="icon" href="./icons/icon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="./styles.css">
   <title>آزمایشگاه کامل PWA</title>
 </head>
 <body>
@@ -20,28 +21,24 @@
       <article class="status-card"><span>Service Worker</span><strong id="swStatus">در حال ثبت…</strong></article>
       <article class="status-card"><span>نسخه برنامه</span><strong id="appVersion">1.0.0</strong></article>
     </section>
-
     <section class="card">
       <div class="section-title"><div><span class="tag">01 · INSTALLABILITY</span><h2>نصب‌پذیری و به‌روزرسانی</h2></div></div>
       <p>در مرورگرهای پشتیبان، رویداد beforeinstallprompt امکان نمایش دکمه نصب سفارشی را می‌دهد. در iOS معمولاً باید از منوی Share گزینه Add to Home Screen را انتخاب کرد.</p>
       <div class="actions"><button id="checkUpdateButton">بررسی نسخه جدید</button><button id="skipWaitingButton" class="secondary">فعال‌سازی نسخه جدید</button></div>
       <p id="updateMessage" class="hint" role="status">وضعیت به‌روزرسانی اینجا نمایش داده می‌شود.</p>
     </section>
-
     <section class="card">
       <span class="tag">02 · OFFLINE FIRST</span><h2>آفلاین و Cache</h2>
-      <p>فایل‌های اصلی در زمان نصب Service Worker ذخیره می‌شوند. این بخش با قطع اینترنت نیز در دسترس است. درخواست‌های API در این نمونه صف می‌شوند و پس از اتصال مجدد با Background Sync ارسال می‌شوند (در مرورگرهای پشتیبان).</p>
+      <p>فایل‌های اصلی در زمان نصب Service Worker ذخیره می‌شوند. درخواست‌های API در این نمونه صف می‌شوند و پس از اتصال مجدد با Background Sync ارسال می‌شوند (در مرورگرهای پشتیبان).</p>
       <div class="actions"><button id="queueButton">افزودن درخواست به صف آفلاین</button><button id="showQueueButton" class="secondary">نمایش صف</button></div>
       <p id="queueStatus" class="hint" role="status">صف ارسال هنوز بررسی نشده است.</p>
     </section>
-
     <section class="card">
       <span class="tag">03 · PUSH API</span><h2>Push Notification</h2>
       <p>برای Push واقعی، سرور باید کلیدهای VAPID داشته باشد. ابتدا سرور را طبق README اجرا کن و کلید عمومی را در فایل app.js قرار بده. سپس مجوز اعلان را بده و اشتراک بساز.</p>
       <div class="actions"><button id="subscribeButton">فعال‌سازی اعلان‌ها</button><button id="testPushButton" class="secondary">ارسال اعلان آزمایشی از سرور</button></div>
       <p id="pushStatus" class="hint" role="status">Push تا زمان پیکربندی Backend فعال نمی‌شود.</p>
     </section>
-
     <section class="card">
       <span class="tag">04 · WEB PLATFORM APIs</span><h2>قابلیت‌های تکمیلی مرورگر</h2>
       <div class="feature-list">
@@ -52,7 +49,6 @@
       </div>
       <p id="platformStatus" class="hint" role="status"></p>
     </section>
-
     <section class="card">
       <span class="tag">05 · LOCAL DATA</span><h2>ذخیره‌سازی محلی</h2>
       <p>این یادداشت در localStorage ذخیره می‌شود و پس از بستن مرورگر باقی می‌ماند. برای داده‌های حجیم یا ساختاریافته از IndexedDB استفاده کن.</p>
